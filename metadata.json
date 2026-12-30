@@ -1,0 +1,8 @@
+{
+  "name": "Remix SwitchInstaller",
+  "description": "Replica el motor de instalación PackageInstaller usado por Smart Switch: sesiones con splits APK/.apks/.xapk, verificación previa, monitor de logs y código fuente Kotlin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

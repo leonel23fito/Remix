@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwitchInstaller</string>
+    <string name="nav_installer">Instalar</string>
+    <string name="nav_logs">Registro</string>
+    <string name="nav_code">Código</string>
+    <string name="app_subtitle">Motor PackageInstaller de restauración</string>
+
+    <string name="hero_title">Restauración por sesión</string>
+    <string name="hero_subtitle">Replica el flujo real de Smart Switch usando PackageInstaller, streams de APK divididos, fsync y BroadcastReceiver.</string>
+    <string name="empty_state_tip">Selecciona un APK, varios splits o un archivo .apks/.xapk/.zip para inspeccionar y crear una sesión de instalación.</string>
+
+    <string name="permission_granted_title">Origen de instalación autorizado</string>
+    <string name="permission_granted_desc">canRequestPackageInstalls() = true. Listo para confirmar sesiones del sistema.</string>
+    <string name="permission_denied_title">Permiso requerido para instalar APK</string>
+    <string name="permission_denied_desc">Habilita \"Instalar aplicaciones desconocidas\" para que PackageInstaller pueda iniciar sesiones.</string>
+    <string name="permission_open_settings">Configurar</string>
+
+    <string name="pick_apk_button">Elegir APK / Splits</string>
+    <string name="pick_bundle_button">Abrir .APKS / .XAPK</string>
+    <string name="clear_selection">Quitar</string>
+
+    <string name="section_session_params">Parámetros SessionParams</string>
+    <string name="param_restore_reason">INSTALL_REASON_DEVICE_RESTORE</string>
+    <string name="param_restore_reason_desc">Marca la instalación como restauración de dispositivo (API 26+).</string>
+    <string name="param_source_local">PACKAGE_SOURCE_LOCAL_FILE</string>
+    <string name="param_source_local_desc">Declara el origen como archivo local (API 33+).</string>
+    <string name="param_no_user_action">USER_ACTION_NOT_REQUIRED</string>
+    <string name="param_no_user_action_desc">Solo omite el diálogo si la app es propietaria o privilegiada (API 31+).</string>
+    <string name="param_dont_kill">setDontKillApp(true)</string>
+    <string name="param_dont_kill_desc">Evita cerrar la app en caliente durante actualizaciones compatibles (API 34+).</string>
+    <string name="param_update_ownership">setRequestUpdateOwnership(true)</string>
+    <string name="param_update_ownership_desc">Solicita propiedad de futuras actualizaciones (API 34+).</string>
+    <string name="param_mode_full">MODE_FULL_INSTALL</string>
+    <string name="param_mode_inherit">MODE_INHERIT_EXISTING</string>
+
+    <string name="install_action_button">Ejecutar sesión PackageInstaller</string>
+    <string name="abandon_action_button">Abandonar sesión</string>
+    <string name="recheck_permission">Verificar permiso</string>
+
+    <string name="stage_create">Crear</string>
+    <string name="stage_verify">Verificar</string>
+    <string name="stage_stream">Stream</string>
+    <string name="stage_commit">Commit</string>
+    <string name="stage_result">Resultado</string>
+
+    <string name="section_active_sessions">Sesiones activas del sistema</string>
+    <string name="no_active_sessions">No hay sesiones abiertas en packageInstaller.mySessions.</string>
+    <string name="refresh_sessions">Actualizar</string>
+    <string name="abandon_session_cd">Abandonar sesión</string>
+
+    <string name="section_preflight">Inspección previa del paquete</string>
+    <string name="section_splits">Entradas APK en la sesión</string>
+
+    <string name="logs_title">Monitor PackageInstaller</string>
+    <string name="logs_filter_all">Todo</string>
+    <string name="logs_filter_session">Sesión</string>
+    <string name="logs_filter_error">Errores</string>
+    <string name="logs_copy">Copiar</string>
+    <string name="logs_clear">Limpiar</string>
+    <string name="logs_empty">Aún no hay eventos en esta sesión. Elige un paquete o ejecuta una verificación para ver las llamadas reales.</string>
+    <string name="history_title">Historial local de sesiones</string>
+    <string name="history_empty">Sin instalaciones registradas todavía en la base de datos local.</string>
+    <string name="logs_copied_toast">Registro copiado al portapapeles</string>
+
+    <string name="code_title">Arquitectura y código fuente</string>
+    <string name="code_subtitle">Implementación real en Kotlin del motor de instalación replicando el flujo de Smart Switch.</string>
+    <string name="code_copy">Copiar código</string>
+    <string name="code_copied_toast">Código copiado al portapapeles</string>
+    <string name="code_compare_title">Smart Switch (Sistema) vs. App normal</string>
+
+    <string name="cd_app_icon">Icono de la aplicación</string>
+    <string name="cd_hero_illustration">Ilustración de transferencia de paquetes entre teléfonos</string>
+    <string name="cd_status_icon">Estado</string>
+
+    <string name="dpc_title_active">Device Owner activo (DPC)</string>
+    <string name="dpc_title_inactive">Modo Device Owner no activo</string>
+    <string name="dpc_desc_active">isDeviceOwnerApp() = true. PackageInstaller omitirá el diálogo y mostrará la notificación oficial del sistema.</string>
+    <string name="dpc_desc_inactive">En dispositivos administrados sin cuentas, provisiona esta app como Device Owner para instalar sin diálogo vía API oficial.</string>
+    <string name="dpc_copy_cmd">Copiar comando ADB</string>
+    <string name="dpc_cmd_copied">Comando ADB copiado al portapapeles</string>
+</resources>
